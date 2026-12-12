@@ -36,3 +36,10 @@ TensorFlow/Keras MobileNetV2, Gradio, Next.js, Mongoose. Datasets: [Fresh and St
 
 ## AI tool use
 Claude wrote the Next.js website, the API function added to the Python app and draft documents.
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/396f4b05-48b5-4891-9744-c90d85b272fd" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2910bf76-27d6-433a-93f6-963232cd678f" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2141bf17-bf43-4012-977c-dbfaf1e31a59" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/fc2ca1af-68be-4bc4-b1bd-2e31a05536bc" />
+
+
+
