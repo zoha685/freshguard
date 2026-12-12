@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 import { notFound, redirect } from "next/navigation";
 import ScanEditor from "@/components/ScanEditor";
-import { ADVICE } from "@/lib/advice";
+import { ADVICE, DETAILS } from "@/lib/advice";
 import { getCurrentUser } from "@/lib/auth";
 import Scan from "@/models/Scan";
 
@@ -21,7 +21,7 @@ export default async function ScanDetail({ params, searchParams }) {
     <>
       <div className="card">
         <img className="preview" src={scan.thumbnail} alt={scan.item} />
-        <h1>{scan.item}</h1>
+        <h1 className="name-title">{scan.item}</h1>
         <p className="muted">
           {scan.aiConfirmed ? `Food identified by AI (${percent(scan.itemConfidence)})` : "Food name typed by you (not confirmed by AI)"}
         </p>
@@ -30,6 +30,14 @@ export default async function ScanDetail({ params, searchParams }) {
           <p>{text}</p>
         </div>
         {tip && <p><b>Your history:</b> {tip.slice(0, 200)}</p>}
+        <div className="advice-box">
+          <h3>Health Impact &amp; Consumption Risk</h3>
+          <p>{DETAILS[scan.status].impact}</p>
+        </div>
+        <div className="advice-box">
+          <h3>Recommended Safety &amp; Handling Measures</h3>
+          <ul>{DETAILS[scan.status].steps.map((step) => <li key={step}>{step}</li>)}</ul>
+        </div>
         <p>Model confidence: {percent(scan.confidence)}</p>
         {[...scan.probabilities].map(([name, value]) => (
           <div className="bar" key={name}><span>{name.replace("_", " ")}</span><div><i style={{ width: percent(value) }} /></div><b>{percent(value)}</b></div>
