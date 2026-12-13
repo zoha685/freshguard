@@ -2,7 +2,7 @@
 Check from a photo whether food looks fresh, stale or spoiled.
 
 **Live website:** https://purebite-check.vercel.app/
-**Test account:** afshannaz1818@gmail.com / test.account
+**Test account:** afshannaz1818@gmail.com / test.account.01
 
 ## Problem and users
 People at home and in hostels often cannot tell if food is still safe to eat.
